@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pth
+*.egg-info/
+build/
+dist/
+.omc/
+.claude/
+debug/
+/outputs
+/outputs2
+/outputs3
+/outputs4
+/outputs5
